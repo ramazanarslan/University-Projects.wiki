@@ -47,3 +47,28 @@
     2. Availability
         1. For customer, the system shall have a mobile application on both platform (iOS, android)
         2. For Shopkeeper and super admin, the system shall have a mobile application.
+
+
+
+
+## Expected Screen
+1. Customer
+    1. Sign in
+    2. Sign up
+    3. Forgot Password
+    4. Change Password
+    5. Profile
+    6. About
+    7. Rewards
+    8. Entering Reward Password 
+    9. Shop List
+    10. Filter Shop List
+2. Shopkeeper
+    1. Sign in 
+    2.  Campaing List
+    3. Create Campaign
+    4. Campaing Detail
+    5. Dashboard
+3. Admin
+    1. register user
+    2. Dashboard
