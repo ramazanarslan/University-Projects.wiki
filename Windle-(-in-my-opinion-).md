@@ -27,6 +27,9 @@
             2. Campaign should have a creation time, and deadline 
             3. Campaign should expire when deadline come.
             4. SK should set password for every campaign.
+            5. Count 
+
+
         4. Campaign List
             1. Sk shall be able to list created campaigns.
         5. Campaign Detail
