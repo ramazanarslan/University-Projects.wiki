@@ -41,11 +41,14 @@
         7. Create Shop User
             1. Admin shall be able to create shop
                 1. Shop name, email, password, address, location (long, lat), phone, logo
-        8. Dashboard
+        8. Shop List
+        9. Shop Update
+        10. Dashboard
             1. Admin can see the number of Shopkeeper that bought the application
             2. Admin can see the number of customer that registered the system.
             3. Admin can see the list that five of the most popular campaigns
             4. Admin can see the number of customers that used the prizes.
+
 2.  Non-Functional Requirements
     1. Accessibility
         1. The language of the system shall be Turkish.
