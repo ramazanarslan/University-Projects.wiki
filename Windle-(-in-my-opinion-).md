@@ -18,32 +18,34 @@
             2. Customer shall be able to enter the reward password given by the cashier.
         8. About
             1. Customer should get information about us
-    2. Shopkeeper (SK)
+    2. Admin
         1. Sign In
-            1. SK shall be able to login the system via email and password which is provided by super admin.
+            1. Admin shall be able to login the system via email and password
         2. Sign Out
         3. Create Campaign
-            1. SK shall be able to create a campaign. 
-            2. Campaign should have a creation time, and deadline 
+            1. Admin shall be able to create a campaign. 
+            2. Campaign's duration time should be 3 months, 6 months, one year
             3. Campaign should expire when deadline come.
-            4. SK should set password for every campaign.
+            4. Admin should set password for every campaign.
             5. Count 
-
+            7. Every campaign must belongs to a shop.
+            8. System should log the creation time of campaign
 
         4. Campaign List
             1. Sk shall be able to list created campaigns.
         5. Campaign Detail
             1. Sk should display campaign created time and deadline, campaign name
-            2. SK should change password when Sk desire.
-        6. Dashboard
-            1. Sk shall be able to see the number of customers which get the campaigns
-    3. Super Admin
-        1. Create SK User
-            1. Super admin shall be able to create user for shopkeeper
-                1. Shopkeeper name, email, password, address, location (long, lat), phone
-        2. Dashboard
-            1. Super admin can see the number of Shopkeeper that bought the application
-            2. Super admin can see the number of customer that registered the system.
+        6. Campaign Update
+            2. Admin should change password, duration, count, related shop.
+        
+        7. Create Shop User
+            1. Admin shall be able to create shop
+                1. Shop name, email, password, address, location (long, lat), phone, logo
+        8. Dashboard
+            1. Admin can see the number of Shopkeeper that bought the application
+            2. Admin can see the number of customer that registered the system.
+            3. Admin can see the list that five of the most popular campaigns
+            4. Admin can see the number of customers that used the prizes.
 2.  Non-Functional Requirements
     1. Accessibility
         1. The language of the system shall be Turkish.
